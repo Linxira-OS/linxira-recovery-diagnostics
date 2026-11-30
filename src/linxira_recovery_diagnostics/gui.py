@@ -247,6 +247,7 @@ class MainWindow(QMainWindow):
 def main(argv: Sequence[str] | None = None) -> int:
     app = QApplication(list(argv) if argv is not None else sys.argv)
     app.setApplicationName("Linxira Recovery Diagnostics")
+    app.setDesktopFileName("org.linxira.RecoveryDiagnostics")
     app.setStyleSheet("""
         QMainWindow { background: #f4f5f7; }
         QTabWidget::pane { border: 1px solid #c7cbd1; background: white; }
