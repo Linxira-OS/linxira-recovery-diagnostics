@@ -16,7 +16,7 @@
   <url type="vcs-browser">https://github.com/Linxira-OS/linxira-recovery-diagnostics</url>
   <url type="bugtracker">https://github.com/Linxira-OS/linxira-recovery-diagnostics/issues</url>
   <url type="help">https://linxira-os.github.io/linxira-wiki/</url>
-  <releases>
+  <releases><release version="0.3.2" date="2026-12-05" />
     <release version="0.3.0" date="2026-09-27" />
     <release version="0.2.0" date="2026-07-22" />
   </releases>
